@@ -4,6 +4,10 @@ I think geometry to be a visual form of mathematics.
 
 ## Videos(영상)
 
+### Dev Note p.471
+
+[![Development Note p.471](https://img.youtube.com/vi/3dAy3Jhd5t0/0.jpg)](https://www.youtube.com/watch?v=3dAy3Jhd5t0)
+
 ### Dev Note p.660
 
 [![Development Note p.660](https://img.youtube.com/vi/6TqksJEhw0g/0.jpg)](https://www.youtube.com/watch?v=6TqksJEhw0g)
